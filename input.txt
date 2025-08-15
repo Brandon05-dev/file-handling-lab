@@ -1,0 +1,5 @@
+Hello world
+Python is amazing
+I love learning code
+File handling is useful
+Error handling makes programs safe
